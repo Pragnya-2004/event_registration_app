@@ -1,0 +1,16 @@
+:root{
+  --neon-1: #7c3aed;
+  --neon-2: #06b6d4;
+  --card-bg: linear-gradient(180deg, rgba(255,255,255,0.9), rgba(255,255,255,0.8));
+}
+body { background: radial-gradient(circle at 10% 10%, rgba(124,58,237,0.06), transparent 10%), linear-gradient(180deg,#f8fafc,#ffffff); min-height:100vh; }
+.neon-nav { background: linear-gradient(90deg,var(--neon-1),var(--neon-2)); box-shadow: 0 8px 30px rgba(3,7,18,0.2); }
+.hero { background: linear-gradient(180deg, rgba(7,3,26,0.85), rgba(6,17,42,0.6)); border-bottom-left-radius:22px; border-bottom-right-radius:22px; }
+.hero .display-5 { color: #e6e9ff; text-shadow: 0 4px 22px rgba(92,60,187,0.25); }
+.event-card { border-radius:12px; transition: transform .18s ease, box-shadow .18s ease; }
+.event-card:hover { transform: translateY(-6px); box-shadow: 0 20px 40px rgba(7,12,34,0.12); }
+.event-card .neon { background: linear-gradient(90deg,var(--neon-1),var(--neon-2)); -webkit-background-clip: text; color: transparent; font-weight:700; }
+.card { border-radius:12px; }
+.small { color: #6b7280; }
+.registerBtn { box-shadow: 0 6px 18px rgba(3,7,18,0.06); }
+input[disabled] { background: #f3f4f6; }
